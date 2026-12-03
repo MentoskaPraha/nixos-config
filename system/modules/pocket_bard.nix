@@ -5,15 +5,15 @@
   libxrender, libxtst, libxxf86vm, libpulseaudio
 }:
 let 
-  version = "3.2.0";
-  build = "240";
+  version = "3.2.4";
+  build = "245";
 in stdenv.mkDerivation {
   pname = "pocketbard";
   inherit version;
 
   src = fetchurl {
     url = "https://downloads.pocketbard.app/desktop/releases/v${version}-b${build}/pocketbard-${version}-${build}-linux-amd64.tar.gz";
-    hash = "sha256-OhyLhkYR9iyv1qaLsMrJRrAxggXe94CWrVbDG+bzcNU=";
+    hash = "sha256-H9s/aIG0OmBKyO3vEhIzkvv1vnnUIavlOfOKRaeJ7mE=";
   };
 
   nativeBuildInputs = [ autoPatchelfHook patchelf ];

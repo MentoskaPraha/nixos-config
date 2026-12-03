@@ -36,6 +36,12 @@ fwupdmgr get-updates
 fwupdmgr update
 ```
 
+Lastly [ATLauncher](./system/modules/atlauncher.nix) and [PocketBard](./system/modules/pocket_bard.nix) need to be updated manually via their module files. Simply changing the version numbers (and build numbers if applicable) and updating the hash in the `fetchurl` function is enough. To get the hash for the `fetchurl` function it's the following command:
+
+```sh
+nix store prefetch-file url-from-fetchurl-command
+```
+
 ## Installing on a new Machine
 
 When installing on a new machine, use the graphical installer to setup the basic system. Then clone this repo and rebuild to use it.
