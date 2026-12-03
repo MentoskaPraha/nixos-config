@@ -7,7 +7,7 @@
   ];
 
   # We use the latest and greatest in this house
-  boot.kernelPackages = pkgs.linux_latest;
+  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   # Gaming Graphics config
   hardware.graphics = {
