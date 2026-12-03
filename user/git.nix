@@ -13,6 +13,7 @@
       credential = {
         helper = "manager";
         credentialStore = "secretservice";
+        "https://gitea.bustard.party".provider = "generic";
       };
     };
   };
