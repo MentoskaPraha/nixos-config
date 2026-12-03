@@ -6,8 +6,8 @@
     ./desktop.nix
   ];
 
-  # We use LTS because the latest and greatest seems broken
-  boot.kernelPackages = pkgs.linuxPackages;
+  # We use the latest and greatest in this house
+  boot.kernelPackages = pkgs.linux_latest;
 
   # Gaming Graphics config
   hardware.graphics = {
