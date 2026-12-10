@@ -28,6 +28,7 @@
         open-vsx.qwtel.sqlite-viewer
         open-vsx.vscode-icons-team.vscode-icons
         open-vsx.jnoortheen.nix-ide
+        open-vsx.mkhl.direnv
 
         # Flutter dev
         open-vsx.dart-code.dart-code
