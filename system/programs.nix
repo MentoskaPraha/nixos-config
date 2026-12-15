@@ -38,7 +38,7 @@ in {
     # Gaming Stuff
     cartridges # Game launcher
     heroic # Game launcher for Epic Games/GOG
-    (pkgs.callPackage ./modules/atlauncher.nix { }) # Minecraft
+    atlauncher # Minecraft
 
     # Development
     intellij-idea
