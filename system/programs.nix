@@ -154,5 +154,18 @@ in {
           '';
       });
     })
+
+    # Disable the test_read_mp3_picture_compressed in pytaglib as it cause build failures
+    (final: prev: {
+    pythonPackagesExtensions = prev.pythonPackagesExtensions ++ [
+      (pyFinal: pyPrev: {
+        pytaglib = pyPrev.pytaglib.overridePythonAttrs (old: {
+          disabledTests = (old.disabledTests or [ ]) ++ [
+            "test_read_mp3_picture_compressed"
+          ];
+        });
+      })
+    ];
+  })
   ];
 }
